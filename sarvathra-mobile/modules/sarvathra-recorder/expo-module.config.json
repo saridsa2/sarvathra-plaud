@@ -1,0 +1,14 @@
+{
+  "platforms": [
+    "apple", "android"
+  ],
+  "android": { "modules": ["dev.sarvathra.recorder.SarvathraRecorderModule"] },
+  "apple": {
+    "modules": [
+      "SarvathraRecorderModule"
+    ],
+    "appDelegateSubscribers": [
+      "AskNotificationSubscriber"
+    ]
+  }
+}

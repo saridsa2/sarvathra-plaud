@@ -1,0 +1,9 @@
+node_modules/
+.wrangler/
+.dev.vars*
+.env*
+*.wav
+*.aiff
+*-auth.json
+*-sfu.json
+__pycache__/

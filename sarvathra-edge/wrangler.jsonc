@@ -1,0 +1,56 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "sarvathra-edge",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": {
+    "enabled": false
+  },
+  "vars": {
+    "PUBLIC_ORIGIN": "https://sarvathra-edge.s-satya-suman-f4c.workers.dev",
+    "APNS_KEY_ID": "",
+    "APNS_TEAM_ID": "",
+    "APNS_TOPIC": "dev.sarvathra.mobile",
+    "APNS_ENVIRONMENT": "sandbox",
+    "INFERENCE_PROVIDER": "mac",
+    "INFERENCE_ORIGIN": "https://sarvathra-compute.satyasumansaridae.work"
+  },
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "WORKFLOWS",
+        "class_name": "Workflows"
+      },
+      {
+        "name": "LIVE",
+        "class_name": "LiveController"
+      },
+      {
+        "name": "ASK_JOBS",
+        "class_name": "AskJobs"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": [
+        "LiveController"
+      ]
+    },
+    {
+      "tag": "v2",
+      "new_sqlite_classes": [
+        "AskJobs"
+      ]
+    },
+    {
+      "tag": "v3",
+      "new_sqlite_classes": [
+        "Workflows"
+      ]
+    }
+  ]
+}

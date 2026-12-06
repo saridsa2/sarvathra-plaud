@@ -1,0 +1,291 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		EF32C540DB9A26B192F35D6E /* Bluetooth/RecorderLiveProbe.swift in Sources */ = {isa = PBXBuildFile; fileRef = 816853E9A749BEEE320DD7B5; };
+		B5ED644D3B404F50AF742236 /* Bluetooth/RecorderAudio.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A92C845C13671AAD6744F13; };
+		F0A0B25B000F93F94A85B897 /* Bluetooth/RecorderTransfer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6AE707088D5A4AF915A57C88; };
+		10A2304F1FF8F2A892C6A3CC /* Bluetooth/Protocol20Authentication.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8B71E23CBBF7F3135F081BE; };
+		BABEA90D400ABE45796464AC /* Bluetooth/RecorderCredentials.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FD95423227B3B89EE9065CB; };
+		112C2BF88DCB3276B958E747 /* Bluetooth/RecorderProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76A485BDF181225F64E0BF03 /* Bluetooth/RecorderProtocol.swift */; };
+		2313E4ACEAE41E2767430366 /* Views/AgentsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9493DBB1033BDA4E6DD27A5 /* Views/AgentsView.swift */; };
+		27B9E23E52949D4E35952AF3 /* Views/ConnectView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAC9C68FA3D9DA2BD9DE11B4 /* Views/ConnectView.swift */; };
+		405880DCFF6D2EEE441B95D8 /* Views/LiveSessionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24A72312BA7307898F15DE65 /* Views/LiveSessionView.swift */; };
+		4BA56194495EFF815425F3F0 /* SarvathraApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D6AF182F3AAEC07A6AAD8B4 /* SarvathraApp.swift */; };
+		6509CF11F67EC3335E5DC8C5 /* Models/AppStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCFEFA5827F2B9AC54A601EB /* Models/AppStore.swift */; };
+		9BC6806F8EC9175F9E40564E /* Bluetooth/RecorderBluetooth.swift in Sources */ = {isa = PBXBuildFile; fileRef = F855CAF505B782083AEFACAA /* Bluetooth/RecorderBluetooth.swift */; };
+		DF6F33F714EFC4050EDC018A /* Design/Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = A631E393D53AD821CF496161 /* Design/Components.swift */; };
+		F759AB2E67D822DC73B1E1F4 /* Views/ConversationDetail.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B303605EA2A0529D009002B /* Views/ConversationDetail.swift */; };
+		FA5203E9B27F8BC7DF199997 /* Views/RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1EC30C2B42DCE186715333A4 /* Views/RootView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		816853E9A749BEEE320DD7B5 /* Bluetooth/RecorderLiveProbe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Bluetooth/RecorderLiveProbe.swift; sourceTree = "<group>"; };
+		5A92C845C13671AAD6744F13 /* Bluetooth/RecorderAudio.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Bluetooth/RecorderAudio.swift; sourceTree = "<group>"; };
+		6AE707088D5A4AF915A57C88 /* Bluetooth/RecorderTransfer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Bluetooth/RecorderTransfer.swift; sourceTree = "<group>"; };
+		D8B71E23CBBF7F3135F081BE /* Bluetooth/Protocol20Authentication.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Bluetooth/Protocol20Authentication.swift; sourceTree = "<group>"; };
+		5FD95423227B3B89EE9065CB /* Bluetooth/RecorderCredentials.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Bluetooth/RecorderCredentials.swift; sourceTree = "<group>"; };
+		1EC30C2B42DCE186715333A4 /* Views/RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/RootView.swift; sourceTree = "<group>"; };
+		24A72312BA7307898F15DE65 /* Views/LiveSessionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/LiveSessionView.swift; sourceTree = "<group>"; };
+		38A007151ABE87CC01A5B6E9 /* Sarvathra.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Sarvathra.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3B303605EA2A0529D009002B /* Views/ConversationDetail.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/ConversationDetail.swift; sourceTree = "<group>"; };
+		6D6AF182F3AAEC07A6AAD8B4 /* SarvathraApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SarvathraApp.swift; sourceTree = "<group>"; };
+		76A485BDF181225F64E0BF03 /* Bluetooth/RecorderProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Bluetooth/RecorderProtocol.swift; sourceTree = "<group>"; };
+		A631E393D53AD821CF496161 /* Design/Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Design/Components.swift; sourceTree = "<group>"; };
+		BCFEFA5827F2B9AC54A601EB /* Models/AppStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/AppStore.swift; sourceTree = "<group>"; };
+		D9493DBB1033BDA4E6DD27A5 /* Views/AgentsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/AgentsView.swift; sourceTree = "<group>"; };
+		EAC9C68FA3D9DA2BD9DE11B4 /* Views/ConnectView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/ConnectView.swift; sourceTree = "<group>"; };
+		F855CAF505B782083AEFACAA /* Bluetooth/RecorderBluetooth.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Bluetooth/RecorderBluetooth.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7561BFB015D8F536760CB671 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		828D338A9B04221C9CBE286F /* Sarvathra */ = {
+			isa = PBXGroup;
+			children = (
+				76A485BDF181225F64E0BF03 /* Bluetooth/RecorderProtocol.swift */,
+				816853E9A749BEEE320DD7B5 /* Bluetooth/RecorderLiveProbe.swift */,
+				5A92C845C13671AAD6744F13 /* Bluetooth/RecorderAudio.swift */,
+				6AE707088D5A4AF915A57C88 /* Bluetooth/RecorderTransfer.swift */,
+				D8B71E23CBBF7F3135F081BE /* Bluetooth/Protocol20Authentication.swift */,
+				5FD95423227B3B89EE9065CB /* Bluetooth/RecorderCredentials.swift */,
+				F855CAF505B782083AEFACAA /* Bluetooth/RecorderBluetooth.swift */,
+				A631E393D53AD821CF496161 /* Design/Components.swift */,
+				BCFEFA5827F2B9AC54A601EB /* Models/AppStore.swift */,
+				6D6AF182F3AAEC07A6AAD8B4 /* SarvathraApp.swift */,
+				D9493DBB1033BDA4E6DD27A5 /* Views/AgentsView.swift */,
+				EAC9C68FA3D9DA2BD9DE11B4 /* Views/ConnectView.swift */,
+				3B303605EA2A0529D009002B /* Views/ConversationDetail.swift */,
+				24A72312BA7307898F15DE65 /* Views/LiveSessionView.swift */,
+				1EC30C2B42DCE186715333A4 /* Views/RootView.swift */,
+			);
+			path = Sarvathra;
+			sourceTree = "<group>";
+		};
+		B28B7AF69320201D1CF206EB = {
+			isa = PBXGroup;
+			children = (
+				828D338A9B04221C9CBE286F /* Sarvathra */,
+				FBDC4F23F93125BBEEAE800C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FBDC4F23F93125BBEEAE800C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				38A007151ABE87CC01A5B6E9 /* Sarvathra.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0E8A3AD980EC179856012B7E /* Sarvathra */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8D8B67C81BE4F695571BC034 /* Build configuration list for PBXNativeTarget "Sarvathra" */;
+			buildPhases = (
+				BCE16DD0260827ECF338C787 /* Sources */,
+				7561BFB015D8F536760CB671 /* Frameworks */,
+				0189424A5A60FED329FA868E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Sarvathra;
+			productName = Sarvathra;
+			productReference = 38A007151ABE87CC01A5B6E9 /* Sarvathra.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		98F54143AB4E86B28C3AFEE0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2720;
+				TargetAttributes = {
+					0E8A3AD980EC179856012B7E = {
+						CreatedOnToolsVersion = 27.2;
+					};
+				};
+			};
+			buildConfigurationList = 01DF1D3A7F02866ECA6BB742 /* Build configuration list for PBXProject "Sarvathra" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B28B7AF69320201D1CF206EB;
+			productRefGroup = FBDC4F23F93125BBEEAE800C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0E8A3AD980EC179856012B7E /* Sarvathra */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0189424A5A60FED329FA868E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		BCE16DD0260827ECF338C787 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				112C2BF88DCB3276B958E747 /* Bluetooth/RecorderProtocol.swift in Sources */,
+				EF32C540DB9A26B192F35D6E /* Bluetooth/RecorderLiveProbe.swift in Sources */,
+				B5ED644D3B404F50AF742236 /* Bluetooth/RecorderAudio.swift in Sources */,
+				F0A0B25B000F93F94A85B897 /* Bluetooth/RecorderTransfer.swift in Sources */,
+				10A2304F1FF8F2A892C6A3CC /* Bluetooth/Protocol20Authentication.swift in Sources */,
+				BABEA90D400ABE45796464AC /* Bluetooth/RecorderCredentials.swift in Sources */,
+				9BC6806F8EC9175F9E40564E /* Bluetooth/RecorderBluetooth.swift in Sources */,
+				DF6F33F714EFC4050EDC018A /* Design/Components.swift in Sources */,
+				6509CF11F67EC3335E5DC8C5 /* Models/AppStore.swift in Sources */,
+				4BA56194495EFF815425F3F0 /* SarvathraApp.swift in Sources */,
+				2313E4ACEAE41E2767430366 /* Views/AgentsView.swift in Sources */,
+				27B9E23E52949D4E35952AF3 /* Views/ConnectView.swift in Sources */,
+				F759AB2E67D822DC73B1E1F4 /* Views/ConversationDetail.swift in Sources */,
+				405880DCFF6D2EEE441B95D8 /* Views/LiveSessionView.swift in Sources */,
+				FA5203E9B27F8BC7DF199997 /* Views/RootView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		639A7CA24D39909E713B47F7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Sarvathra;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Sarvathra uses Bluetooth to find your recorder and connect to it.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.sarvathra.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		7082CC0B6FC1282FCEABD07A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Sarvathra;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Sarvathra uses Bluetooth to find your recorder and connect to it.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.sarvathra.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		89E1FD6268CC0F221A2BE178 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		E6DE6C99132752C914FEF632 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		01DF1D3A7F02866ECA6BB742 /* Build configuration list for PBXProject "Sarvathra" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				89E1FD6268CC0F221A2BE178 /* Debug */,
+				E6DE6C99132752C914FEF632 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8D8B67C81BE4F695571BC034 /* Build configuration list for PBXNativeTarget "Sarvathra" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7082CC0B6FC1282FCEABD07A /* Debug */,
+				639A7CA24D39909E713B47F7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+}

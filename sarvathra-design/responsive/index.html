@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en" data-theme="india">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Sarvathra — adaptive layout exploration</title>
+<link rel="icon" href="data:,">
+<link rel="preload" href="../assets/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="rv" id="rv">
+
+  <details class="rv-bar" id="rv-bar" open>
+    <summary>
+      <span class="rv-brand">SARVATHRA</span>
+      <span class="rv-sub">Adaptive layout exploration · foldable and tablet</span>
+      <span class="rv-toggle"></span>
+    </summary>
+    <div class="rv-ctl" aria-label="Preview controls">
+      <div class="rv-g">
+        <span class="rv-l">Window (representative sizes)</span>
+        <div class="rv-row" id="rv-presets" role="group" aria-label="Window size"></div>
+      </div>
+      <div class="rv-g">
+        <label class="rv-l" for="rv-width">Width</label>
+        <div class="rv-row"><input type="range" id="rv-width" min="320" max="1440" step="2" value="816"><span class="rv-num" id="rv-wnum"></span></div>
+      </div>
+      <div class="rv-g">
+        <span class="rv-l">Device conditions</span>
+        <div class="rv-row">
+          <button type="button" class="rv-b" id="rv-fold">Fold / unfold</button>
+          <button type="button" class="rv-b" id="rv-hinge" aria-pressed="false">Hinge guide</button>
+          <button type="button" class="rv-b" id="rv-kb" aria-pressed="false">Keyboard</button>
+        </div>
+      </div>
+      <div class="rv-g">
+        <label class="rv-l" for="rv-lib">Library</label>
+        <select id="rv-lib"><option value="sample">Sample</option><option value="one">One recording</option><option value="empty">Empty</option></select>
+      </div>
+      <div class="rv-g">
+        <label class="rv-l" for="rv-mac">Mac</label>
+        <select id="rv-mac"><option value="asleep">Asleep</option><option value="awake">Awake</option><option value="unset">Not set up</option></select>
+      </div>
+      <div class="rv-g">
+        <span class="rv-l">Simulated processing</span>
+        <div class="rv-row">
+          <button type="button" class="rv-b" id="rv-hold" aria-pressed="true">Hold</button>
+          <button type="button" class="rv-b" id="rv-fail" aria-pressed="false">Fail next step</button>
+        </div>
+      </div>
+      <div class="rv-g">
+        <label class="rv-l" for="rv-theme">Theme</label>
+        <select id="rv-theme"></select>
+      </div>
+      <div class="rv-g">
+        <span class="rv-l">More</span>
+        <div class="rv-row"><a class="rv-b rv-a" href="board.html">Review board</a></div>
+      </div>
+    </div>
+  </details>
+
+  <main class="rv-stage" id="rv-stage">
+    <div class="rv-fit" id="rv-fit">
+      <div class="rv-frame" id="rv-frame">
+        <div class="app" id="win" aria-label="Sarvathra adaptive prototype"></div>
+        <div class="rv-kb" id="rv-kbd" hidden>Software keyboard · placeholder</div>
+        <div class="rv-hinge" id="rv-hingeband" hidden><span>Hinge / occlusion guide · illustrative</span></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="rv-foot">
+    <span id="rv-label"></span>
+    <span>Fictional sample content. Processing, playback and Mac sync are simulated in this preview.</span>
+  </footer>
+</div>
+
+<script src="../icons.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

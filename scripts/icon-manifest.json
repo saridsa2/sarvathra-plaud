@@ -1,0 +1,425 @@
+{
+  "sarvathra-mobile/app/features/companion/icons.json": {
+    "global": null,
+    "icons": {
+      "faMagnifyingGlass": {
+        "name": "magnifying-glass",
+        "style": "regular"
+      },
+      "faMicrophone": {
+        "name": "microphone",
+        "style": "regular"
+      },
+      "faWaveformLines": {
+        "name": "waveform-lines",
+        "style": "regular"
+      },
+      "faLayerGroup": {
+        "name": "layer-group",
+        "style": "regular"
+      },
+      "faSparkles": {
+        "name": "sparkles",
+        "style": "regular"
+      },
+      "faSliders": {
+        "name": "sliders",
+        "style": "regular"
+      },
+      "faLaptop": {
+        "name": "laptop",
+        "style": "regular"
+      },
+      "faArrowUpRight": {
+        "name": "arrow-up-right",
+        "style": "regular"
+      },
+      "faPlay": {
+        "name": "play",
+        "style": "regular"
+      },
+      "faPause": {
+        "name": "pause",
+        "style": "regular"
+      },
+      "faStop": {
+        "name": "stop",
+        "style": "regular"
+      },
+      "faBookmark": {
+        "name": "bookmark",
+        "style": "regular"
+      },
+      "faCircleCheck": {
+        "name": "circle-check",
+        "style": "regular"
+      },
+      "faChevronLeft": {
+        "name": "chevron-left",
+        "style": "regular"
+      },
+      "faEllipsis": {
+        "name": "ellipsis",
+        "style": "regular"
+      },
+      "faShieldCheck": {
+        "name": "shield-check",
+        "style": "regular"
+      },
+      "faBolt": {
+        "name": "bolt",
+        "style": "regular"
+      },
+      "faPlus": {
+        "name": "plus",
+        "style": "regular"
+      },
+      "faXmark": {
+        "name": "xmark",
+        "style": "regular"
+      },
+      "faHeadphones": {
+        "name": "headphones",
+        "style": "regular"
+      },
+      "faFileLines": {
+        "name": "file-lines",
+        "style": "regular"
+      },
+      "faArrowRight": {
+        "name": "arrow-right",
+        "style": "regular"
+      },
+      "faLink": {
+        "name": "link",
+        "style": "regular"
+      },
+      "faCircle": {
+        "name": "circle",
+        "style": "regular"
+      },
+      "faGear": {
+        "name": "gear",
+        "style": "regular"
+      },
+      "faArrowDownToLine": {
+        "name": "arrow-down-to-line",
+        "style": "regular"
+      },
+      "faCircleExclamation": {
+        "name": "circle-exclamation",
+        "style": "regular"
+      },
+      "faPaperPlane": {
+        "name": "paper-plane",
+        "style": "regular"
+      },
+      "faPenToSquare": {
+        "name": "pen-to-square",
+        "style": "regular"
+      },
+      "faCopy": {
+        "name": "copy",
+        "style": "regular"
+      },
+      "faChevronDown": {
+        "name": "chevron-down",
+        "style": "regular"
+      },
+      "faArrowRotateLeft": {
+        "name": "arrow-rotate-left",
+        "style": "regular"
+      },
+      "faBriefcase": {
+        "name": "briefcase",
+        "style": "regular"
+      },
+      "faUser": {
+        "name": "user",
+        "style": "regular"
+      },
+      "faHeart": {
+        "name": "heart",
+        "style": "regular"
+      },
+      "faLightbulb": {
+        "name": "lightbulb",
+        "style": "regular"
+      },
+      "faGrid2": {
+        "name": "grid-2",
+        "style": "regular"
+      },
+      "faArrowUp": {
+        "name": "arrow-up",
+        "style": "regular"
+      },
+      "faPaperPlaneTop": {
+        "name": "paper-plane-top",
+        "style": "regular"
+      },
+      "faCalendar": {
+        "name": "calendar",
+        "style": "regular"
+      }
+    }
+  },
+  "sarvathra-design/icons.js": {
+    "global": "SARVATHRA_ICONS",
+    "icons": {
+      "faMagnifyingGlass": {
+        "name": "magnifying-glass",
+        "style": "regular"
+      },
+      "faMicrophone": {
+        "name": "microphone",
+        "style": "regular"
+      },
+      "faWaveformLines": {
+        "name": "waveform-lines",
+        "style": "regular"
+      },
+      "faLayerGroup": {
+        "name": "layer-group",
+        "style": "regular"
+      },
+      "faSparkles": {
+        "name": "sparkles",
+        "style": "regular"
+      },
+      "faSliders": {
+        "name": "sliders",
+        "style": "regular"
+      },
+      "faLaptop": {
+        "name": "laptop",
+        "style": "regular"
+      },
+      "faArrowUpRight": {
+        "name": "arrow-up-right",
+        "style": "regular"
+      },
+      "faPlay": {
+        "name": "play",
+        "style": "regular"
+      },
+      "faPause": {
+        "name": "pause",
+        "style": "regular"
+      },
+      "faStop": {
+        "name": "stop",
+        "style": "regular"
+      },
+      "faBookmark": {
+        "name": "bookmark",
+        "style": "regular"
+      },
+      "faCircleCheck": {
+        "name": "circle-check",
+        "style": "regular"
+      },
+      "faChevronLeft": {
+        "name": "chevron-left",
+        "style": "regular"
+      },
+      "faEllipsis": {
+        "name": "ellipsis",
+        "style": "regular"
+      },
+      "faShieldCheck": {
+        "name": "shield-check",
+        "style": "regular"
+      },
+      "faBolt": {
+        "name": "bolt",
+        "style": "regular"
+      },
+      "faPlus": {
+        "name": "plus",
+        "style": "regular"
+      },
+      "faXmark": {
+        "name": "xmark",
+        "style": "regular"
+      },
+      "faHeadphones": {
+        "name": "headphones",
+        "style": "regular"
+      },
+      "faFileLines": {
+        "name": "file-lines",
+        "style": "regular"
+      },
+      "faArrowRight": {
+        "name": "arrow-right",
+        "style": "regular"
+      },
+      "faLink": {
+        "name": "link",
+        "style": "regular"
+      },
+      "faCircle": {
+        "name": "circle",
+        "style": "regular"
+      },
+      "faGear": {
+        "name": "gear",
+        "style": "regular"
+      },
+      "faArrowDownToLine": {
+        "name": "arrow-down-to-line",
+        "style": "regular"
+      },
+      "faCircleExclamation": {
+        "name": "circle-exclamation",
+        "style": "regular"
+      }
+    }
+  },
+  "sarvathra-design/review-icons.js": {
+    "global": "REVIEW_ICONS",
+    "icons": {
+      "faMagnifyingGlass": {
+        "name": "magnifying-glass",
+        "style": "regular"
+      },
+      "faMicrophone": {
+        "name": "microphone",
+        "style": "regular"
+      },
+      "faWaveformLines": {
+        "name": "waveform-lines",
+        "style": "regular"
+      },
+      "faLayerGroup": {
+        "name": "layer-group",
+        "style": "regular"
+      },
+      "faSparkles": {
+        "name": "sparkles",
+        "style": "regular"
+      },
+      "faSliders": {
+        "name": "sliders",
+        "style": "regular"
+      },
+      "faLaptop": {
+        "name": "laptop",
+        "style": "regular"
+      },
+      "faArrowUpRight": {
+        "name": "arrow-up-right",
+        "style": "regular"
+      },
+      "faPlay": {
+        "name": "play",
+        "style": "regular"
+      },
+      "faPause": {
+        "name": "pause",
+        "style": "regular"
+      },
+      "faStop": {
+        "name": "stop",
+        "style": "regular"
+      },
+      "faBookmark": {
+        "name": "bookmark",
+        "style": "regular"
+      },
+      "faCircleCheck": {
+        "name": "circle-check",
+        "style": "regular"
+      },
+      "faChevronLeft": {
+        "name": "chevron-left",
+        "style": "regular"
+      },
+      "faEllipsis": {
+        "name": "ellipsis",
+        "style": "regular"
+      },
+      "faShieldCheck": {
+        "name": "shield-check",
+        "style": "regular"
+      },
+      "faBolt": {
+        "name": "bolt",
+        "style": "regular"
+      },
+      "faPlus": {
+        "name": "plus",
+        "style": "regular"
+      },
+      "faXmark": {
+        "name": "xmark",
+        "style": "regular"
+      },
+      "faHeadphones": {
+        "name": "headphones",
+        "style": "regular"
+      },
+      "faFileLines": {
+        "name": "file-lines",
+        "style": "regular"
+      },
+      "faArrowRight": {
+        "name": "arrow-right",
+        "style": "regular"
+      },
+      "faLink": {
+        "name": "link",
+        "style": "regular"
+      },
+      "faCircle": {
+        "name": "circle",
+        "style": "regular"
+      },
+      "faGear": {
+        "name": "gear",
+        "style": "regular"
+      },
+      "faArrowDownToLine": {
+        "name": "arrow-down-to-line",
+        "style": "regular"
+      },
+      "faCircleExclamation": {
+        "name": "circle-exclamation",
+        "style": "regular"
+      },
+      "faPaperPlane": {
+        "name": "paper-plane",
+        "style": "regular"
+      },
+      "faCopy": {
+        "name": "copy",
+        "style": "regular"
+      },
+      "faArrowRotateLeft": {
+        "name": "arrow-rotate-left",
+        "style": "regular"
+      },
+      "faClockRotateLeft": {
+        "name": "clock-rotate-left",
+        "style": "regular"
+      },
+      "faPenToSquare": {
+        "name": "pen-to-square",
+        "style": "regular"
+      },
+      "faChevronDown": {
+        "name": "chevron-down",
+        "style": "regular"
+      },
+      "faCalendar": {
+        "name": "calendar",
+        "style": "regular"
+      },
+      "faPaperPlaneTop": {
+        "name": "paper-plane-top",
+        "style": "regular"
+      }
+    }
+  }
+}

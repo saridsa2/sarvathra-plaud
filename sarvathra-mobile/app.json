@@ -1,0 +1,84 @@
+{
+  "name": "Sarvathra",
+  "slug": "Sarvathra",
+  "scheme": "sarvathra",
+  "version": "1.0.0",
+  "orientation": "default",
+  "userInterfaceStyle": "automatic",
+  "icon": "./assets/images/sarvathra-icon.png",
+  "updates": {
+    "fallbackToCacheTimeout": 0
+  },
+  "newArchEnabled": true,
+  "jsEngine": "hermes",
+  "assetBundlePatterns": [
+    "**/*"
+  ],
+  "android": {
+    "icon": "./assets/images/sarvathra-icon.png",
+    "package": "dev.sarvathra.mobile",
+    "adaptiveIcon": {
+      "foregroundImage": "./assets/images/sarvathra-icon.png",
+      "backgroundColor": "#111B33"
+    },
+    "allowBackup": false,
+    "edgeToEdgeEnabled": true,
+    "softwareKeyboardLayoutMode": "resize"
+  },
+  "ios": {
+    "icon": "./assets/images/sarvathra-icon.png",
+    "supportsTablet": true,
+    "bundleIdentifier": "dev.sarvathra.mobile",
+    "infoPlist": {
+      "NSBluetoothAlwaysUsageDescription": "Connect to your recorder and transfer your recordings.",
+      "UIFileSharingEnabled": true,
+      "LSSupportsOpeningDocumentsInPlace": true
+    },
+    "requireFullScreen": false
+  },
+  "web": {
+    "favicon": "./assets/images/sarvathra-icon.png",
+    "bundler": "metro"
+  },
+  "plugins": [
+    "expo-localization",
+    "expo-font",
+    [
+      "expo-splash-screen",
+      {
+        "image": "./assets/images/sarvathra-splash.png",
+        "imageWidth": 120,
+        "resizeMode": "contain",
+        "backgroundColor": "#111B33"
+      }
+    ],
+    [
+      "react-native-edge-to-edge",
+      {
+        "android": {
+          "parentTheme": "Light",
+          "enforceNavigationBarContrast": false
+        }
+      }
+    ],
+    [
+      "expo-build-properties",
+      {
+        "ios": {
+          "deploymentTarget": "16.0"
+        }
+      }
+    ],
+    "./plugins/withMinimumDeploymentTarget",
+    "./plugins/withSceneLifecycle",
+    "./plugins/withAdaptiveWindows"
+  ],
+  "experiments": {
+    "tsconfigPaths": true
+  },
+  "extra": {
+    "ignite": {
+      "version": "11.5.0"
+    }
+  }
+}

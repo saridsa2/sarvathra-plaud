@@ -1,0 +1,13 @@
+.DS_Store
+DerivedData/
+.build/
+build/
+xcuserdata/
+*.xcuserstate
+*.xcresult
+*.ipa
+*.mobileprovision
+__pycache__/
+*.credentials.json
+sn_signature.json
+user_rsa_*.pem

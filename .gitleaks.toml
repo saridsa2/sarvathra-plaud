@@ -1,0 +1,7 @@
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Non-secret local storage keys and prose caught by generic API-key rule"
+regexTarget = "secret"
+regexes = ['''^sarvathra\.ask\.pending\.v1$''', '''^sarvathra\.responsive\.v1$''']

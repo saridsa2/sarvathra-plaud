@@ -1,0 +1,57 @@
+# Dependencies and generated builds
+node_modules/
+target/
+dist/
+build/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.wrangler/
+.expo/
+.DS_Store
+*.log
+coverage/
+# Private runtime state and provisioning
+.env
+.env.*
+!.env.example
+.dev.vars*
+*.credentials.json
+*-auth.json
+processing-setup.json
+service.json
+vllm.json
+*.p8
+*.p12
+*.pem
+*.key
+*.jks
+*.keystore
+*.mobileprovision
+*.sqlite*
+*.db
+# Models, original third-party packages, personal media and captures
+models/
+captures/
+recordings/
+*.safetensors
+*.gguf
+*.bin
+*.xapk
+*.apk
+*.ipa
+*.wav
+*.ogg
+*.opus
+*.pcm
+*.mp3
+*.m4a
+*.mp4
+*.mov
+# Licensed assets are generated on the licensed developer's machine only
+/sarvathra-mobile/app/features/companion/icons.json
+/sarvathra-design/icons.js
+/sarvathra-design/review-icons.js
+/sarvathra-edge/wrangler.local.jsonc

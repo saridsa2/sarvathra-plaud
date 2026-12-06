@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en" data-theme="india">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Sarvathra — design review</title>
+<link rel="preload" href="assets/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="review" id="review" data-view="proto">
+
+  <aside class="side" aria-label="Design review">
+    <div class="brand">
+      <span class="brand-name">SARVATHRA</span>
+      <span class="brand-sub">Audio companion<br>Interface design, v1</span>
+    </div>
+
+    <nav class="side-nav" aria-label="Screens">
+      <p class="side-label">Screens</p>
+      <button type="button" data-act="nav" data-id="library"><span class="num">01</span>Library</button>
+      <button type="button" data-act="nav" data-id="recording"><span class="num">02</span>Recording</button>
+      <button type="button" data-act="nav" data-id="detail"><span class="num">03</span>Conversation</button>
+      <button type="button" data-act="nav" data-id="agents"><span class="num">04</span>Agents</button>
+      <button type="button" data-act="nav" data-id="devices"><span class="num">05</span>Devices</button>
+    </nav>
+
+    <div class="side-block">
+      <p class="side-label">View</p>
+      <div class="seg" role="group" aria-label="View mode">
+        <button type="button" data-act="view" data-id="proto">Prototype</button>
+        <button type="button" data-act="view" data-id="grid">Screen grid</button>
+      </div>
+    </div>
+
+    <div class="side-block">
+      <p class="side-label">Color theme</p>
+      <div id="theme-options"></div>
+    </div>
+
+    <p class="side-foot"><i class="dot ok"></i>Local preview<br><span>Sample content. No network, no device commands.</span></p>
+  </aside>
+
+  <main class="stage" id="stage">
+    <div class="device" id="phone" aria-label="Sarvathra app prototype"></div>
+    <div class="grid" id="grid" hidden></div>
+  </main>
+
+  <aside class="notes" id="notes" aria-label="Design notes"></aside>
+</div>
+
+<script src="icons.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

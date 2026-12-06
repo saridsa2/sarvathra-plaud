@@ -1,0 +1,25 @@
+[project]
+name = "sarvathra-backend"
+version = "0.1.0"
+description = "Modal inference services for Sarvathra's phone agent"
+requires-python = ">=3.12"
+dependencies = [
+    "modal==1.5.4",
+    "fastapi==0.165.1",
+    "pydantic==2.14.4",
+    "httpx==0.29.0",
+    "av==16.0.1",
+    "numpy==2.2.6",
+    "protobuf==6.33.6",
+]
+
+[dependency-groups]
+dev = [
+    "pytest==9.2.0",
+    "ruff==0.17.6",
+    "websockets==15.0.1",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

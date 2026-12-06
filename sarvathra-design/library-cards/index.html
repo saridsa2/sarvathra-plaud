@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en" data-theme="india">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sarvathra · Recording card and search · Component preview</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="pv">
+  <!-- Preview harness: everything with a pv- class is outside the product UI. -->
+  <header class="pv-bar">
+    <div class="pv-id">
+      <span class="pv-brand">SARVATHRA</span>
+      <span class="pv-tag">Component preview</span>
+      <span class="pv-sub">Recording card · Search field. Specimen content only, nothing here ships.</span>
+    </div>
+    <div class="pv-ctl">
+      <div class="pv-g" role="group" aria-label="Preview context">
+        <span class="pv-l">Context</span>
+        <div class="pv-row" id="pvCtx"></div>
+      </div>
+      <div class="pv-g" role="group" aria-label="Preview palette">
+        <span class="pv-l">Palette</span>
+        <div class="pv-row" id="pvTheme"></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="pv-main">
+    <section class="pv-sec" aria-labelledby="pvLiveH">
+      <h1 class="pv-h" id="pvLiveH">Live</h1>
+      <p class="pv-note" id="pvCtxNote"></p>
+      <div class="pv-stage">
+        <div class="pv-frame" id="pvFrame">
+          <!-- Product UI starts here. -->
+          <div class="app" id="app" data-ctx="phone" data-stack="list">
+            <section class="pane pane-list" aria-label="Library">
+              <header class="lib-head"><h2 class="lib-title">Library</h2></header>
+              <div class="lib-search" id="libSearch"></div>
+              <p class="lib-n" id="libCount" role="status" aria-live="polite"></p>
+              <div class="lib-scroll" id="libScroll">
+                <ul class="rc-list" id="rcList" aria-label="Recordings"></ul>
+                <div class="empty" id="libEmpty" hidden></div>
+              </div>
+            </section>
+            <section class="pane pane-detail" id="detail" aria-label="Recording"></section>
+          </div>
+          <!-- Product UI ends here. -->
+        </div>
+      </div>
+    </section>
+
+    <section class="pv-sec" aria-labelledby="pvStatesH">
+      <h2 class="pv-h" id="pvStatesH">States</h2>
+      <p class="pv-note">Static specimens at the 300px list-pane width. Hover, pressed and focus are forced here; try them for real in the live frame above.</p>
+      <div class="pv-board" id="pvBoard" inert></div>
+    </section>
+  </main>
+</div>
+<script src="../icons.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

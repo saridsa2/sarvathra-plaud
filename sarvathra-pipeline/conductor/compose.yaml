@@ -1,0 +1,52 @@
+# Local development only. Requires a DBOS-issued development/trial license.
+# Both published ports are loopback-only; this stack has no OAuth configuration.
+name: sarvathra-conductor
+services:
+  postgres:
+    restart: unless-stopped
+    image: postgres@sha256:97fb53376be3e4fb1a8a61421daa69dcc3bf2fa39bda3259f5245f9a455af1a9
+    environment:
+      POSTGRES_USER: conductor
+      POSTGRES_PASSWORD: ${CONDUCTOR_DB_PASSWORD:?Set a dedicated database password}
+      POSTGRES_DB: conductor
+    volumes:
+      - conductor-data:/var/lib/postgresql/data
+    healthcheck:
+      test: [CMD-SHELL, "pg_isready -U conductor -d conductor"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  conductor:
+    restart: unless-stopped
+    image: dbosdev/conductor@sha256:1a0c95a19853cafe7c7cb27c9c964c8362810731c12675fdaf1409a9adb5da6c
+    environment:
+      DBOS__CONDUCTOR_DB_URL: postgresql://conductor:${CONDUCTOR_DB_PASSWORD}@postgres:5432/conductor?sslmode=disable
+      DBOS_CONDUCTOR_LICENSE_KEY: ${DBOS_CONDUCTOR_LICENSE_KEY:?A DBOS development license is required}
+    ports:
+      - "127.0.0.1:18090:8090"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test: [CMD, curl, -f, http://localhost:8090/healthz]
+      interval: 10s
+      timeout: 3s
+      retries: 12
+      start_period: 10s
+  console:
+    restart: unless-stopped
+    image: dbosdev/console@sha256:23d44a6048ea1c7115e89de39d1c4242f9468f0867b7d1415ef5b20964b258ef
+    environment:
+      DBOS_CONDUCTOR_URL: conductor:8090
+    ports:
+      - "127.0.0.1:18080:8080"
+    depends_on:
+      conductor:
+        condition: service_healthy
+    healthcheck:
+      test: [CMD, curl, -f, http://localhost:8080/health]
+      interval: 10s
+      timeout: 3s
+      retries: 12
+volumes:
+  conductor-data:
