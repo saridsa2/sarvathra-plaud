@@ -7,8 +7,10 @@ The original workspace and its running services are unchanged.
 
 The active product is mobile + edge + pipeline + knowledge. SwiftUI, early MLX,
 Modal and design prototypes are retained as historical reference at their existing
-paths. Modal is retired. The future personal-agent-builder specification is a
-separate design direction, not a feature claim for the current recorder app.
+paths. Modal is retired. The personal-agent-builder specification was included
+in the initial snapshot and subsequently moved to the independent private
+[Personal Agent Factory repository](https://github.com/saridsa2/personal-agent-factory).
+Its product documents and implementation belong there, not in this repository.
 
 Excluded: dependencies, build output, generated iOS/Android projects, model weights,
 private runtime configurations, recordings, XAPK/firmware, demo capture artifacts,
