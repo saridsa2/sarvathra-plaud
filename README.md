@@ -1,5 +1,8 @@
 # Sarvathra
 
+Resuming development? Read [the project checkpoint](PROJECT-CONTEXT.md) for
+current decisions, active components, prior validation, and workspace boundaries.
+
 A personal companion for Plaud recorders: import audio, read timestamped transcripts,
 review summaries, and ask questions with links back to the original recording.
 The current mobile app supports iOS and Android through React Native and native
